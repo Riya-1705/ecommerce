@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Payment</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Payment Method</h2>
+
+<p id="payTotal"></p>
+
+<form>
+    <input type="radio" name="pay" checked> UPI <br><br>
+    <input type="radio" name="pay"> Credit / Debit Card <br><br>
+    <input type="radio" name="pay"> Cash on Delivery <br><br>
+
+    <button type="button" onclick="paymentDone()">Pay Now</button>
+</form>
+
+<script>
+let cart = JSON.parse(localStorage.getItem("cart")) || [];
+let total = 0;
+cart.forEach(item => total += item.price);
+document.getElementById("payTotal").innerText = "Total Amount: ₹" + total;
+
+function paymentDone() {
+    alert("Payment Successful (Demo)");
+    localStorage.removeItem("cart");
+    window.location.href = "index.html";
+}
+</script>
+
+</body>
+</html>

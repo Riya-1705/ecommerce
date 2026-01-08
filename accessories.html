@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Accessories</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<div class="navbar">
+    <a href="index.html">Home</a> |
+    <a href="login.html">Login</a> |
+    <a href="logout.html">Logout</a> |
+    <a href="cart.html">🛒 Cart (<span id="cartCount">0</span>)</a>
+</div>
+
+<h2>Accessories Section</h2>
+
+<!-- Search bar -->
+<input type="text" id="searchInput" placeholder="Search accessories..." onkeyup="searchProduct()" class="search">
+
+<!-- Products grid -->
+<div class="products">
+
+    <div class="product-card">
+        <img src="images/aces1.jpg">
+        <h3>Handbag</h3>
+        <p>₹1500</p>
+        <button onclick="addToCart('Handbag',1500)">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="images/aces2.jpg">
+        <h3>NECKLACE</h3>
+        <p>₹2000</p>
+        <button onclick="addToCart('Shoes',2000)">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="images/aces3.jpg">
+        <h3>Watch</h3>
+        <p>₹3000</p>
+        <button onclick="addToCart('Watch',3000)">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="images/aces4.jpg">
+        <h3>SUNGLASSES</h3>
+        <p>₹800</p>
+        <button onclick="addToCart('Belt',800)">Add to Cart</button>
+    </div>
+
+   
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

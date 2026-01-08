@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Makeup</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<div class="navbar">
+    <a href="index.html">Home</a> |
+    <a href="login.html">Login</a> |
+    <a href="logout.html">Logout</a> |
+    <a href="cart.html">🛒 Cart (<span id="cartCount">0</span>)</a>
+</div>
+
+<h2>Makeup Section</h2>
+
+<!-- Search bar -->
+<input type="text" id="searchInput" placeholder="Search makeup..." onkeyup="searchProduct()" class="search">
+
+<!-- Products grid -->
+<div class="products">
+
+    <div class="product-card">
+        <img src="images/make1.jpg">
+        <h3>MASKARA</h3>
+        <p>₹800</p>
+        <button onclick="addToCart('Lipstick',800)">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="images/make2.jpg">
+        <h3>LIPSTICK</h3>
+        <p>₹1500</p>
+        <button onclick="addToCart('Foundation',1500)">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="images/make3.jpg">
+        <h3>MAKEUP KIT</h3>
+        <p>₹600</p>
+        <button onclick="addToCart('Eyeliner',600)">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="images/make4.jpg">
+        <h3>Blush</h3>
+        <p>₹700</p>
+        <button onclick="addToCart('Blush',700)">Add to Cart</button>
+    </div>
+
+    
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

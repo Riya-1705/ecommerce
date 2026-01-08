@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Clothes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<div class="navbar">
+    <a href="index.html">Home</a> |
+    <a href="login.html">Login</a> |
+    <a href="logout.html">Logout</a> |
+    <a href="cart.html">🛒 Cart (<span id="cartCount">0</span>)</a>
+</div>
+
+<h2>Clothes Section</h2>
+
+<!-- Search bar -->
+<input type="text" id="searchInput" placeholder="Search clothes..." onkeyup="searchProduct()" class="search">
+
+<!-- Products grid -->
+<div class="products">
+
+    <div class="product-card">
+        <img src="images/clo1.jpg">
+        <h3>JACKET</h3>
+        <p>₹500</p>
+        <button onclick="addToCart('T-Shirt',500)">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="images/clo2.jpg">
+        <h3>DENIM</h3>
+        <p>₹1200</p>
+        <button onclick="addToCart('Jeans',1200)">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="images/clo3.jpg">
+        <h3>CASUAL</h3>
+        <p>₹2500</p>
+        <button onclick="addToCart('Jacket',2500)">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="images/clo4.jpg">
+        <h3>DAILY WEAR</h3>
+        <p>₹800</p>
+        <button onclick="addToCart('Shirt',800)">Add to Cart</button>
+    </div>
+
+   
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
